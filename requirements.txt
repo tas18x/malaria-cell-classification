@@ -1,0 +1,8 @@
+tensorflow>=2.16
+numpy
+pandas
+pillow
+matplotlib
+scikit-learn
+streamlit>=1.50
+altair>=5

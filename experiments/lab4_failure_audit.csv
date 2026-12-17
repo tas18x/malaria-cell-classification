@@ -1,0 +1,6 @@
+case,true,predicted,parasitized_score,baselines_also_wrong,blur,median_blur,dark_fraction,root_cause
+1,Parasitized,Uninfected,0.157,"resnet50, mobilenetv2, densenet121, efficientnetb0",262.6,369.2,0.014,"Tiny faint dark dot at the top-left cell edge; Grad-CAM looks at the right side and misses it (small early parasite, softer image)"
+2,Parasitized,Uninfected,0.16,"resnet50, mobilenetv2, densenet121, efficientnetb0",233.6,369.2,0.019,No visible stained parasite; all 4 baselines also wrong: likely label noise or parasite out of focus
+3,Parasitized,Uninfected,0.163,"resnet50, mobilenetv2, densenet121, efficientnetb0",452.6,369.2,0.013,"Pale cell with no visible chromatin dot, image is sharp; all baselines also wrong: likely label noise"
+4,Uninfected,Parasitized,0.935,"resnet50, mobilenetv2, densenet121, efficientnetb0",258.6,369.2,0.012,Central dark spot and small purple dots; Grad-CAM on the spot: stain debris / platelet mimicking a ring form
+5,Uninfected,Parasitized,0.911,"resnet50, mobilenetv2, densenet121, efficientnetb0",671.2,369.2,0.017,"Clear magenta ring-like inclusion; Grad-CAM exactly on it: the model reasoning looks correct, label is likely wrong"

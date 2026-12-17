@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.zip
+malaria_dataset/
+cell_images/

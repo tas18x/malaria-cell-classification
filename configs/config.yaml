@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 16,
+  "train_ratio": 0.7,
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "epochs": 10,
+  "learning_rate": 0.0001,
+  "patience": 2,
+  "fine_tune_layers": 30,
+  "threshold": 0.5,
+  "models": [
+    "resnet50",
+    "mobilenetv2",
+    "densenet121",
+    "efficientnetb0"
+  ],
+  "focal_gamma": 2.0,
+  "focal_alpha": 0.6,
+  "release": "v2.0-lab4",
+  "dataset_path": "/content/malaria_dataset/cell_images"
+}

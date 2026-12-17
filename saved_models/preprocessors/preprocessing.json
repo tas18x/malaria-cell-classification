@@ -1,0 +1,13 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "color": "RGB",
+  "input_range": [
+    0,
+    255
+  ],
+  "normalization": "inside each saved model",
+  "threshold": 0.5
+}

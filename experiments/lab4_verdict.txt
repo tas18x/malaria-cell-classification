@@ -1,0 +1,6 @@
+Proposed macro-F1 0.9538 (rank 5 of 5). Best baseline: densenet121 0.9647.
+Versus densenet121: macro-F1 difference -0.0109 -> proposed worse.
+False negatives: proposed 73 vs densenet121 74 (fewest among baselines: 74). False positives: proposed 118.
+Latency: proposed 323.6 ms vs densenet121 472.2 ms and fastest baseline mobilenetv2 179.1 ms.
+Parameters: proposed 4.29 M vs densenet121 7.17 M.
+The proposed model is WORSE than the best baseline on macro-F1. Do not claim it outperforms. Report this honestly, look for a different benefit (false negatives, latency, Grad-CAM) and see the tuning note below the cell.

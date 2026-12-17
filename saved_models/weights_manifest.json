@@ -1,0 +1,90 @@
+{
+  "resnet50": {
+    "filename": "saved_models/baselines/resnet50_best.keras",
+    "parameters": 23850113,
+    "size_mb": 213.62,
+    "framework": "TensorFlow/Keras",
+    "best_val_epoch": 4,
+    "best_val_loss": 0.10566966235637665,
+    "epochs_run": 6
+  },
+  "mobilenetv2": {
+    "filename": "saved_models/baselines/mobilenetv2_best.keras",
+    "parameters": 2422081,
+    "size_mb": 23.7,
+    "framework": "TensorFlow/Keras",
+    "best_val_epoch": 4,
+    "best_val_loss": 0.10452308505773544,
+    "epochs_run": 6
+  },
+  "densenet121": {
+    "filename": "saved_models/baselines/densenet121_best.keras",
+    "parameters": 7168833,
+    "size_mb": 36.32,
+    "framework": "TensorFlow/Keras",
+    "best_val_epoch": 10,
+    "best_val_loss": 0.09840579330921173,
+    "epochs_run": 10
+  },
+  "efficientnetb0": {
+    "filename": "saved_models/baselines/efficientnetb0_best.keras",
+    "parameters": 4213668,
+    "size_mb": 30.91,
+    "framework": "TensorFlow/Keras",
+    "best_val_epoch": 9,
+    "best_val_loss": 0.09324147552251816,
+    "epochs_run": 10
+  },
+  "proposed": {
+    "filename": "saved_models/proposed/best_model.keras",
+    "parameters": 4288663,
+    "size_mb": 31.92,
+    "framework": "TensorFlow/Keras",
+    "release": "v2.0-lab4",
+    "use_multiscale": true,
+    "use_cbam": true,
+    "loss": "focal",
+    "best_val_epoch": 4,
+    "best_val_loss": 0.01408902183175087,
+    "epochs_run": 6
+  },
+  "B_no_cbam": {
+    "filename": "saved_models/ablations/B_no_cbam.keras",
+    "parameters": 4284324,
+    "size_mb": 31.83,
+    "framework": "TensorFlow/Keras",
+    "release": "v2.0-lab4",
+    "use_multiscale": true,
+    "use_cbam": false,
+    "loss": "focal",
+    "best_val_epoch": 7,
+    "best_val_loss": 0.013441657647490501,
+    "epochs_run": 9
+  },
+  "C_no_multiscale": {
+    "filename": "saved_models/ablations/C_no_multiscale.keras",
+    "parameters": 4234775,
+    "size_mb": 31.21,
+    "framework": "TensorFlow/Keras",
+    "release": "v2.0-lab4",
+    "use_multiscale": false,
+    "use_cbam": true,
+    "loss": "focal",
+    "best_val_epoch": 1,
+    "best_val_loss": 0.01473789382725954,
+    "epochs_run": 3
+  },
+  "D_no_focal": {
+    "filename": "saved_models/ablations/D_no_focal.keras",
+    "parameters": 4288663,
+    "size_mb": 31.92,
+    "framework": "TensorFlow/Keras",
+    "release": "v2.0-lab4",
+    "use_multiscale": true,
+    "use_cbam": true,
+    "loss": "bce",
+    "best_val_epoch": 3,
+    "best_val_loss": 0.09686126559972763,
+    "epochs_run": 5
+  }
+}
