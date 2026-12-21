@@ -19,7 +19,8 @@ NAMES = {'proposed': 'MSD-CBAM-Net (ours)', 'resnet50': 'ResNet50', 'mobilenetv2
          'densenet121': 'DenseNet121', 'efficientnetb0': 'EfficientNetB0'}
 RED, GREEN, ACCENT = '#dc2626', '#16a34a', '#4f46e5'
 
-st.set_page_config(page_title='Malaria Cell Classifier', page_icon='🔬', layout='wide')
+st.set_page_config(page_title='Malaria Cell Classifier', page_icon='🔬', layout='wide',
+                   initial_sidebar_state='expanded')
 
 # ---------------- Styling ----------------
 st.markdown(f"""
@@ -28,8 +29,7 @@ st.markdown(f"""
 html, body, [class*="css"], .stMarkdown, .stText {{ font-family: 'Inter', sans-serif; }}
 #MainMenu, footer {{ visibility: hidden; }}
 .block-container {{ padding-top: 2.6rem; max-width: 1250px; }}
-[data-testid="stHeader"] {{ background: transparent; height: 0; }}
-[data-testid="stToolbar"] {{ display: none; }}
+[data-testid="stHeader"] {{ background: transparent; }}
 .hero {{ background: linear-gradient(120deg, #1e1b4b 0%, #4338ca 55%, #7c3aed 100%);
         border-radius: 18px; padding: 26px 30px; color: white; margin-bottom: 18px; }}
 .hero h1 {{ color: white; font-size: 2.0rem; font-weight: 800; margin: 0; padding: 0; }}
